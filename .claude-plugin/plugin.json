@@ -1,0 +1,9 @@
+{
+  "name": "yanhuanchao",
+  "version": "1.5.1",
+  "description": "Carry identity, handoffs and timed letters across Claude Code clears.",
+  "author": {
+    "name": "LICHAOWU"
+  },
+  "license": "PolyForm-Shield-1.0.0"
+}

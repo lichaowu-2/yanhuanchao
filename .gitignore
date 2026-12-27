@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Left behind when a test run is killed
+/tmp*/
+.yanhuanchao/
