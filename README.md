@@ -1,8 +1,12 @@
 # Yanhuanchao · 燕还巢 1.5.1
 
-We use this workflow in our studio and share it here for anyone who finds it useful. Maintenance is occasional. We do not accept change submissions.
+**After you clear a Claude Code session, the new one has forgotten how you like to work and where things stood. Yanhuanchao hands it back your working instructions, a handoff written from the transcript, and reminders that come due at a set time.**
+
+Needs Claude Code 2.1.295+ and Python 3.9+ (standard library only, nothing to install) · [中文](README.zh.md)
 
 A mirror carries your working instructions across a Claude Code clear. A separate session writes a short handoff from the transcript. Hooks give the next session the mirror, the handoff location and timed letters. **Letters never wake an idle session.** They wait for a prompt or a tool completion. You decide when to clear.
+
+We use this workflow in our studio and share it here for anyone who finds it useful. Maintenance is occasional. We do not accept change submissions.
 
 ## One round
 
