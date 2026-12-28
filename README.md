@@ -9,7 +9,7 @@ A mirror carries your working instructions across a Claude Code clear. A separat
 1. In the project root run `/yanhuanchao:start`. Replace the mirror template at the printed path. The path is printed on every run. The fork waits without a running process.
 2. Work normally. Try `/yanhuanchao:letter --due +2h --text "Check the export." --void after=+4h`.
 3. Run `/yanhuanchao:handoff`. Wait for background completion. Let the main session review omissions and add events since the cutoff. Review the result yourself.
-4. When you decide to clear, use `/clear`. Say something to receive elapsed time and any pending delivery. Have Claude read the entire handoff. Run `/yanhuanchao:start` again for a new fork.
+4. When you decide to clear, use `/clear`. If you may miss the last message, above all with an automatic clear of your own, [last words in review-desk](https://github.com/lichaowu-2/review-desk#last-words) can save it for you first. Say something to receive elapsed time and any pending delivery. Have Claude read the entire handoff. Run `/yanhuanchao:start` again for a new fork.
 
 ## Install locally
 

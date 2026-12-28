@@ -9,7 +9,7 @@
 1. 在项目根目录跑 `/yanhuanchao:start`，到打印的位置把镜子模板换成自己的话，每次跑都会打印这个位置。分身等待期间没有常驻进程。
 2. 照常做事。试着写一封 `/yanhuanchao:letter --due +2h --text "检查导出结果。" --void after=+4h`。
 3. 跑 `/yanhuanchao:handoff`，等后台完成通知。让主会话检查可能遗漏的事，补上写交接期间发生的事。自己再看一眼。
-4. 你决定清空时自己按 `/clear`。说一句话，查看空档时间和补递内容，让会话用 Read 通读交接。新一段再跑一次 `/yanhuanchao:start` 才有分身。
+4. 你决定清空时自己按 `/clear`。怕没看到最后一条消息就清掉了（自己做了自动清空的尤其会），可以先用 [review-desk 的「最后的话」](https://github.com/lichaowu-2/review-desk/blob/main/README.zh-CN.md#最后的话)存下来。说一句话，查看空档时间和补递内容，让会话用 Read 通读交接。新一段再跑一次 `/yanhuanchao:start` 才有分身。
 
 ## 本地安装
 
